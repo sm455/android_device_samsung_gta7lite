@@ -34,4 +34,9 @@ def AddImage(info, basename, dest):
 
 def OTA_InstallEnd(info):
   AddImage(info, "dtbo.img", "/dev/block/by-name/dtbo")
+  # vbmeta is eMMC power-on write-protected in recovery; the write only takes
+  # effect on boot paths where WP is not armed - first installs from stock
+  # still need a download mode vbmeta flash
+  AddImage(info, "vbmeta.img", "/dev/block/by-name/vbmeta")
+  AddImage(info, "vbmeta_system.img", "/dev/block/by-name/vbmeta_system")
   return
