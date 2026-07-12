@@ -1412,6 +1412,7 @@ vendor/lib64/libuuid.so;MODULE_SUFFIX=_vendor
 # GNSS
 vendor/bin/hw/vendor.samsung.hardware.gnss@2.0-service
 vendor/bin/mnld
+vendor/bin/mtk_agpsd
 vendor/etc/gnss/MNL_Config.xml
 vendor/etc/gnss/agps_profiles_conf2.xml
 vendor/etc/gnss/ca.pem
