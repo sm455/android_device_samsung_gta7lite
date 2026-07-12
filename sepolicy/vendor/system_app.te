@@ -1,1 +1,8 @@
 allow system_app pinner_service:service_manager find;
+
+binder_call(system_app, hal_health_default)
+binder_call(system_app, hal_thermal_default)
+binder_call(system_app, hal_wifi_default)
+binder_call(system_app, hal_wifi_supplicant_default)
+binder_call(system_app, samsung_hal_light_service)
+binder_call(system_app, samsung_hal_usb_service)
