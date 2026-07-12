@@ -72,6 +72,9 @@ ro.crypto.volume.filenames_mode=aes-256-cts
 ro.vendor.mtk_emmc_support=1
 ro.vendor.mtk_f2fs_enable=1
 
+# Dalvik
+dalvik.vm.heapgrowthlimit=256m
+
 # Display
 debug.sf.auto_latch_unsignaled=0
 debug.sf.disable_client_composition_cache=1
