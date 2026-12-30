@@ -1025,11 +1025,16 @@ vendor/etc/audio_param_huaqin/SWA/VolumeGainMap_AudioParam.xml
 vendor/etc/audio_param_huaqin/SWA/VolumeGainMap_ParamUnitDesc.xml
 vendor/etc/audio_param_huaqin/SWA/Volume_AudioParam.xml
 vendor/etc/audio_param_huaqin/SWA/Volume_ParamUnitDesc.xml
-vendor/etc/aurisys_config.xml
 vendor/etc/init/audiocmdservice_atci.rc
+vendor/etc/aurisys_config.xml
 vendor/lib/hw/audio.primary.mt6765.so
 vendor/lib/hw/audio.r_submix.mt6765.so
 vendor/lib/hw/awinic.audio.effect.so;FIX_SONAME
+vendor/lib/soundfx/libaudioeffectoffload.so
+vendor/lib/soundfx/libaudiopreprocessing_mtk.so
+vendor/lib/soundfx/libmyspace.so
+vendor/lib/soundfx/libswdap.so
+vendor/lib/soundfx/libswspatializer.so
 vendor/lib/lib_SoundAlive_3DPosition_ver202.so
 vendor/lib/lib_iir.so
 vendor/lib/lib_speech_enh.so
@@ -1058,15 +1063,15 @@ vendor/lib/libsecnativefeature.so
 vendor/lib/libspatializerparamstorage.so
 vendor/lib/libspeech_enh_lib.so;FIX_SONAME
 vendor/lib/libspeechparser_vendor.so
-vendor/lib/soundfx/libaudioeffectoffload.so
-vendor/lib/soundfx/libaudiopreprocessing_mtk.so
-vendor/lib/soundfx/libmyspace.so
-vendor/lib/soundfx/libswdap.so
-vendor/lib/soundfx/libswspatializer.so
 vendor/lib/vendor.mediatek.hardware.audio@6.1.so
 vendor/lib/vendor.mediatek.hardware.audio@7.1.so
 vendor/lib64/hw/audio.primary.mt6765.so
 vendor/lib64/hw/audio.r_submix.mt6765.so
+vendor/lib64/soundfx/libaudioeffectoffload.so
+vendor/lib64/soundfx/libaudiopreprocessing_mtk.so
+vendor/lib64/soundfx/libmyspace.so
+vendor/lib64/soundfx/libswdap.so
+vendor/lib64/soundfx/libswspatializer.so
 vendor/lib64/libMtkSpeechEnh.so
 vendor/lib64/lib_SoundAlive_3DPosition_ver202.so
 vendor/lib64/lib_bsscore.so
@@ -1098,17 +1103,12 @@ vendor/lib64/libspatializerparamstorage.so
 vendor/lib64/libspeech_enh_lib.so;FIX_SONAME
 vendor/lib64/libspeechparser_vendor.so
 vendor/lib64/libstereoinfoaccessor_vsdof.so
-vendor/lib64/soundfx/libaudioeffectoffload.so
-vendor/lib64/soundfx/libaudiopreprocessing_mtk.so
-vendor/lib64/soundfx/libmyspace.so
-vendor/lib64/soundfx/libswdap.so
-vendor/lib64/soundfx/libswspatializer.so
 vendor/lib64/vendor.mediatek.hardware.audio@6.1.so
 vendor/lib64/vendor.mediatek.hardware.audio@7.1.so
 
 # Bluetooth
-vendor/bin/autobt
 vendor/bin/hw/android.hardware.bluetooth@1.1-service-mediatek
+vendor/bin/autobt
 vendor/etc/init/android.hardware.bluetooth@1.1-service-mediatek.rc
 vendor/lib/hw/android.hardware.bluetooth@1.1-impl-mediatek.so
 vendor/lib/hw/vendor.mediatek.hardware.bluetooth.audio@2.1-impl.so
@@ -1186,6 +1186,9 @@ vendor/lib/ov02b10_jk_mipi_raw_tuning.so
 vendor/lib/s5k4h7_hlt_mipi_raw_tuning.so
 vendor/lib/sc800cs_ly_mipi_raw_tmo_tuning.so
 vendor/lib/sc800cs_ly_mipi_raw_tuning.so
+vendor/lib64/hw/android.hardware.camera.provider@2.6-impl-mediatek.so
+vendor/lib64/hw/vendor.mediatek.hardware.camera.lomoeffect@1.0-impl.so
+vendor/lib64/mtkcam/libmtkcam_streaminfo_plugin-p1stt.so
 vendor/lib64/gc02m1_sjc_mipi_raw_IdxMgr.so
 vendor/lib64/gc02m1_sjc_mipi_raw_tmo_IdxMgr.so
 vendor/lib64/gc02m1_sjc_mipi_raw_tmo_tuning.so
@@ -1210,8 +1213,6 @@ vendor/lib64/hi846_txd_mipi_raw_IdxMgr.so
 vendor/lib64/hi846_txd_mipi_raw_tmo_IdxMgr.so
 vendor/lib64/hi846_txd_mipi_raw_tmo_tuning.so
 vendor/lib64/hi846_txd_mipi_raw_tuning.so
-vendor/lib64/hw/android.hardware.camera.provider@2.6-impl-mediatek.so
-vendor/lib64/hw/vendor.mediatek.hardware.camera.lomoeffect@1.0-impl.so
 vendor/lib64/lib3a.ae.core.so
 vendor/lib64/lib3a.ae.so
 vendor/lib64/lib3a.af.core.so
@@ -1364,7 +1365,6 @@ vendor/lib64/libmtkcam_ulog.so
 vendor/lib64/libmtkcam_vsync_util.so
 vendor/lib64/libremosaic_wrapper.so
 vendor/lib64/libremosaiclib.so
-vendor/lib64/mtkcam/libmtkcam_streaminfo_plugin-p1stt.so
 vendor/lib64/ov02b10_jk_mipi_raw_IdxMgr.so
 vendor/lib64/ov02b10_jk_mipi_raw_tmo_IdxMgr.so
 vendor/lib64/ov02b10_jk_mipi_raw_tmo_tuning.so
@@ -1412,20 +1412,20 @@ vendor/bin/hw/android.hardware.drm@1.4-service.widevine
 vendor/bin/wvkprov
 vendor/etc/init/android.hardware.drm@1.4-service.widevine.rc
 vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.4-service.widevine.xml
+vendor/lib/mediadrm/libwvdrmengine.so
 vendor/lib/libgz_gp_client.so
 vendor/lib/libgz_uree.so
 vendor/lib/liboemcrypto.so
 vendor/lib/libtlcWidevineModularDrm.so
 vendor/lib/liburee_meta_drmkeyinstall.so
 vendor/lib/libwvhidl.so
-vendor/lib/mediadrm/libwvdrmengine.so
+vendor/lib64/mediadrm/libwvdrmengine.so
 vendor/lib64/libgz_gp_client.so
 vendor/lib64/libgz_uree.so
 vendor/lib64/liboemcrypto.so
 vendor/lib64/libtlcWidevineModularDrm.so
 vendor/lib64/liburee_meta_drmkeyinstall.so
 vendor/lib64/libwvhidl.so
-vendor/lib64/mediadrm/libwvdrmengine.so
 
 # Display
 vendor/bin/hw/android.hardware.graphics.allocator@4.0-service-mediatek
@@ -1448,6 +1448,9 @@ vendor/lib/hw/memtrack.default.so
 vendor/lib/hw/vendor.mediatek.hardware.mms@1.6-impl.so
 vendor/lib/hw/vendor.mediatek.hardware.pq@2.11-impl.so
 vendor/lib/hw/vulkan.mt6765.so;DISABLE_CHECKELF;FIX_SONAME
+vendor/lib/mt6765/libdpframework.so;SYMLINK=vendor/lib/libdpframework.so
+vendor/lib/mt6765/libmtk_drvb.so;SYMLINK=vendor/lib/libmtk_drvb.so
+vendor/lib/mt6765/libpq_prot.so;SYMLINK=vendor/lib/libpq_prot.so
 vendor/lib/libIMGegl.so;DISABLE_CHECKELF
 vendor/lib/libJpgEncPipe.so
 vendor/lib/libOpenCL.so
@@ -1473,9 +1476,6 @@ vendor/lib/libsrv_um.so;DISABLE_CHECKELF;DISABLE_DEPS
 vendor/lib/libufwriter.so
 vendor/lib/libusc.so;DISABLE_CHECKELF
 vendor/lib/libvcodec_utility.so
-vendor/lib/mt6765/libdpframework.so;SYMLINK=vendor/lib/libdpframework.so
-vendor/lib/mt6765/libmtk_drvb.so;SYMLINK=vendor/lib/libmtk_drvb.so
-vendor/lib/mt6765/libpq_prot.so;SYMLINK=vendor/lib/libpq_prot.so
 vendor/lib/vendor.mediatek.hardware.mms@1.0.so
 vendor/lib/vendor.mediatek.hardware.mms@1.1.so
 vendor/lib/vendor.mediatek.hardware.mms@1.2.so
@@ -1508,6 +1508,9 @@ vendor/lib64/hw/memtrack.default.so
 vendor/lib64/hw/vendor.mediatek.hardware.mms@1.6-impl.so
 vendor/lib64/hw/vendor.mediatek.hardware.pq@2.11-impl.so
 vendor/lib64/hw/vulkan.mt6765.so;FIX_SONAME
+vendor/lib64/mt6765/libdpframework.so;SYMLINK=vendor/lib64/libdpframework.so
+vendor/lib64/mt6765/libmtk_drvb.so;SYMLINK=vendor/lib64/libmtk_drvb.so
+vendor/lib64/mt6765/libpq_prot.so;SYMLINK=vendor/lib64/libpq_prot.so
 vendor/lib64/libIMGegl.so
 vendor/lib64/libJpgEncPipe.so
 vendor/lib64/libOpenCL.so
@@ -1535,9 +1538,6 @@ vendor/lib64/libsrv_um.so;DISABLE_CHECKELF;DISABLE_DEPS
 vendor/lib64/libufwriter.so
 vendor/lib64/libusc.so
 vendor/lib64/libvcodec_utility.so
-vendor/lib64/mt6765/libdpframework.so;SYMLINK=vendor/lib64/libdpframework.so
-vendor/lib64/mt6765/libmtk_drvb.so;SYMLINK=vendor/lib64/libmtk_drvb.so
-vendor/lib64/mt6765/libpq_prot.so;SYMLINK=vendor/lib64/libpq_prot.so
 vendor/lib64/vendor.mediatek.hardware.composer_ext@1.0.so
 vendor/lib64/vendor.mediatek.hardware.mms@1.0.so
 vendor/lib64/vendor.mediatek.hardware.mms@1.1.so
@@ -1647,12 +1647,12 @@ vendor/lib64/libteecl.so
 vendor/lib64/libuuid.so;MODULE_SUFFIX=_vendor
 
 # Keymaster
-vendor/lib64/libskeymaster4device.so
 vendor/lib/libdecrypt.so
 vendor/lib64/libdecrypt.so
 vendor/lib64/libgrdm.so
 vendor/lib64/libkeymaster_helper.so
 vendor/lib64/libkmsetkey.so
+vendor/lib64/libskeymaster4device.so
 vendor/lib64/vendor.mediatek.hardware.keymaster_attestation@1.0.so
 vendor/lib64/vendor.mediatek.hardware.keymaster_attestation@1.1.so
 
@@ -1736,9 +1736,9 @@ vendor/etc/VideoLog_dynamic.xml
 vendor/etc/wfd_source_capability.csv
 
 # NVRAM
+vendor/bin/hw/vendor.mediatek.hardware.nvram@1.1-service
 vendor/bin/fuelgauged
 vendor/bin/fuelgauged_nvram
-vendor/bin/hw/vendor.mediatek.hardware.nvram@1.1-service
 vendor/bin/nvram_daemon
 vendor/etc/init/fuelgauged_init.rc
 vendor/etc/init/fuelgauged_nvram_init.rc
@@ -1777,6 +1777,11 @@ vendor/bin/rcs_volte_stack
 vendor/bin/stp_dump3
 vendor/bin/volte_clientapi_ua
 vendor/bin/volte_rcs_ua
+vendor/etc/init/init.cccimdinit.rc
+vendor/etc/init/init.cccirpcd.rc
+vendor/etc/init/networksetting.rc
+vendor/etc/init/volte_clientapi_ua.rc
+vendor/etc/init/volte_rcs_ua.rc
 vendor/etc/ecc_list.xml
 vendor/etc/ecc_list_OP01.xml
 vendor/etc/ecc_list_OP02.xml
@@ -1788,11 +1793,6 @@ vendor/etc/ecc_list_OP20.xml
 vendor/etc/ecc_list_OP236.xml
 vendor/etc/ecc_list_preference.xml
 vendor/etc/factory.ini
-vendor/etc/init/init.cccimdinit.rc
-vendor/etc/init/init.cccirpcd.rc
-vendor/etc/init/networksetting.rc
-vendor/etc/init/volte_clientapi_ua.rc
-vendor/etc/init/volte_rcs_ua.rc
 vendor/etc/smsdbvisitor.xml
 vendor/etc/special_pws_channel.xml
 vendor/etc/virtual-spn-conf-by-efgid1.xml
@@ -1843,8 +1843,8 @@ vendor/lib64/libsimlock.so
 vendor/lib64/libsimmelock.so
 vendor/lib64/libsysenv.so
 vendor/lib64/vendor.mediatek.hardware.clientapi@1.0.so
-vendor/lib64/vendor.mediatek.hardware.meta@1.0.so
 vendor/lib64/vendor.mediatek.hardware.mdmonitor@1.0.so
+vendor/lib64/vendor.mediatek.hardware.meta@1.0.so
 
 # Sensors
 vendor/bin/hw/android.hardware.sensors@2.0-service-mediatek
@@ -1873,10 +1873,10 @@ vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so
 vendor/bin/thermal
 vendor/bin/thermal_manager
 vendor/bin/thermalloadalgod
-vendor/etc/fstb.cfg
 vendor/etc/init/init.thermal.rc
 vendor/etc/init/init.thermal_manager.rc
 vendor/etc/init/init.thermalloadalgod.rc
+vendor/etc/fstb.cfg
 vendor/lib/libMcClient.so
 vendor/lib/libmtcloader.so
 vendor/lib/libthermalalgo.so
@@ -1884,7 +1884,6 @@ vendor/lib64/libMcClient.so
 vendor/lib64/libmtcloader.so
 
 # Wi-Fi
-vendor/lib64/libwifi-hal.so:vendor/lib64/libwifi-hal-mtk.so;FIX_SONAME
 vendor/bin/wlan_assistant
 vendor/bin/wmt_launcher
 vendor/bin/wmt_loader
@@ -1894,5 +1893,6 @@ vendor/lib/meta_wifi_data.so
 vendor/lib/vendor.mediatek.hardware.apmonitor@2.0.so
 vendor/lib64/libapmonitor_vendor.so
 vendor/lib64/libconnfem.so
+vendor/lib64/libwifi-hal.so:vendor/lib64/libwifi-hal-mtk.so;FIX_SONAME
 vendor/lib64/meta_wifi_data.so
 vendor/lib64/vendor.mediatek.hardware.apmonitor@2.0.so
