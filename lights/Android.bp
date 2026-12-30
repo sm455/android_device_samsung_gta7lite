@@ -19,14 +19,14 @@ cc_binary {
     vintf_fragments: ["android.hardware.light-service.mt6765-common.xml"],
     relative_install_path: "hw",
     srcs: [
-        "main.cpp",
         "Lights.cpp",
+        "main.cpp",
     ],
     shared_libs: [
-        "libbase",
-        "libhardware",
-        "libbinder_ndk",
         "android.hardware.light-V2-ndk",
+        "libbase",
+        "libbinder_ndk",
+        "libhardware",
     ],
     vendor: true,
 }
