@@ -18,11 +18,11 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
-    'device/samsung/mt6765-common',
+    'device/samsung/gta7lite',
     'hardware/mediatek',
     'hardware/mediatek/libmtkperf_client',
     'hardware/samsung',
-    'vendor/samsung/mt6765-common',
+    'vendor/samsung/gta7lite',
 ]
 
 
@@ -118,7 +118,7 @@ blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
 module = ExtractUtilsModule(
-    'mt6765-common',
+    'gta7lite',
     'samsung',
     namespace_imports=namespace_imports,
     blob_fixups=blob_fixups,

@@ -1,3 +1,8 @@
 type tee_efs_file, file_type;
 type srt_efs_file, file_type;
 type samsung_sysfs_met, fs_type, sysfs_type;
+type omr_file, file_type;
+type optics_file, file_type;
+type prism_file, file_type;
+type proc_simslot_count, fs_type, proc_type;
+type vendor_radio_data_file, file_type, data_file_type;

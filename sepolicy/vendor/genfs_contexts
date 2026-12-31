@@ -12,3 +12,6 @@ genfscon sysfs /devices/platform/10012000.dvfsrc/met                            
 # Charger
 genfscon sysfs /devices/platform/extcon_usb/extcon/extcon0/cable.0                                                              u:object_r:sysfs_extcon:s0
 genfscon sysfs /devices/platform/extcon_usb/extcon/extcon0/cable.1                                                              u:object_r:sysfs_extcon:s0
+
+# RIL
+genfscon proc /simslot_count                                                                                                    u:object_r:proc_simslot_count:s0

@@ -4,3 +4,9 @@ vendor.bluetooth_fw_ver                             u:object_r:vendor_bluetooth_
 vendor.tzdaemon                                     u:object_r:vendor_tzdaemon_prop:s0
 vendor.secureos.                                    u:object_r:vendor_secureos_prop:s0
 vendor.tzts_daemon                                  u:object_r:vendor_tzts_prop:s0
+ro.vendor.boot.             u:object_r:vendor_radio_prop:s0
+ro.vendor.factory_binary    u:object_r:vendor_radio_prop:s0
+ro.vendor.multisim.         u:object_r:vendor_radio_prop:s0
+ro.vendor.product_ship      u:object_r:vendor_radio_prop:s0
+ro.vendor.radio.            u:object_r:vendor_radio_prop:s0
+vendor.gsm.operator.numeric u:object_r:vendor_radio_prop:s0

@@ -51,3 +51,10 @@ prebuilt_etc {
     src: "etc/ueventd.mt6765.rc",
     soc_specific: true,
 }
+
+prebuilt_etc {
+    name: "init.gta7lite.ril.rc",
+    src: "etc/init.gta7lite.ril.rc",
+    relative_install_path: "init",
+    soc_specific: true,
+}

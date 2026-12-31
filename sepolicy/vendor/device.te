@@ -1,3 +1,4 @@
 type efs_block_device, dev_type;
 type tz_device, dev_type;
 type grdm_device, dev_type;
+type mif_device, dev_type;

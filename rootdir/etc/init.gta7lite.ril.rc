@@ -1,0 +1,43 @@
+on post-fs-data
+    restorecon_recursive /efs
+    restorecon_recursive /data/vendor/secradio
+    mkdir /efs/imei 0775 root radio
+
+on property:ro.boot.sales.param.offset=*
+    setprop ro.vendor.boot.sales.param.offset ${ro.boot.sales.param.offset}
+
+on property:ro.boot.carrierid.param.offset=*
+    setprop ro.vendor.boot.carrierid.param.offset ${ro.boot.carrierid.param.offset}
+
+on property:ro.boot.im.param.offset=*
+    setprop ro.vendor.boot.im.param.offset ${ro.boot.im.param.offset}
+
+on property:ro.boot.me.param.offset=*
+    setprop ro.vendor.boot.me.param.offset ${ro.boot.me.param.offset}
+
+on property:ro.boot.omcnw.param.offset=*
+    setprop ro.vendor.boot.omcnw.param.offset ${ro.boot.omcnw.param.offset}
+
+on property:ro.boot.sn.param.offset=*
+    setprop ro.vendor.boot.sn.param.offset ${ro.boot.sn.param.offset}
+
+on property:ro.boot.debug_level=*
+    setprop ro.vendor.boot.debug_level ${ro.boot.debug_level}
+
+on property:ro.boot.cp_debug_level=*
+    setprop ro.vendor.boot.cp_debug_level ${ro.boot.cp_debug_level}
+
+on property:ro.boot.warranty_bit=*
+    setprop ro.vendor.boot.warranty_bit ${ro.boot.warranty_bit}
+
+on property:ro.boot.force_upload=*
+    setprop ro.vendor.boot.force_upload ${ro.boot.force_upload}
+
+on property:ro.build.characteristics=*
+    setprop ro.vendor.build.characteristics ${ro.build.characteristics}
+
+on property:ro.factory.factory_binary=*
+    setprop ro.vendor.factory_binary ${ro.factory.factory_binary}
+
+on property:gsm.operator.numeric=*
+    setprop vendor.gsm.operator.numeric ${gsm.operator.numeric}

@@ -8,6 +8,13 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/updatable_apex.mk)
 
 $(call inherit-product, $(SRC_TARGET_DIR)/product/non_ab_device.mk)
 
+# Dalvik Heap Configuration
+$(call inherit-product, frameworks/native/build/tablet-10in-xhdpi-2048-dalvik-heap.mk)
+
+# Boot animation
+TARGET_SCREEN_HEIGHT := 1340
+TARGET_SCREEN_WIDTH := 800
+
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += \
     $(LOCAL_PATH)/overlay-lineage
@@ -88,7 +95,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.keymaster@4.0-service.samsung
 
-$(call soong_config_set,samsungVars,target_keymaster4_library,//vendor/samsung/mt6765-common:libskeymaster4device)
+$(call soong_config_set,samsungVars,target_keymaster4_library,//vendor/samsung/gta7lite:libskeymaster4device)
 
 # Lights
 PRODUCT_PACKAGES += \
@@ -146,6 +153,11 @@ PRODUCT_COPY_FILES += \
 ifneq ($(TARGET_IS_WIFI-ONLY),true)
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.telephony.gsm.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.telephony.gsm.xml
+
+PRODUCT_PACKAGES += \
+    init.gta7lite.ril.rc \
+    secril_config_svc \
+    sehradiomanager
 endif
 
 # Power
@@ -231,5 +243,11 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/wifi/wpa_supplicant.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant.conf \
     $(LOCAL_PATH)/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf
 
+# Shipping API Level
+PRODUCT_SHIPPING_API_LEVEL := 30
+
+# Tablet
+PRODUCT_CHARACTERISTICS := tablet
+
 # Inherit the proprietary files
-$(call inherit-product, vendor/samsung/mt6765-common/mt6765-common-vendor.mk)
+$(call inherit-product, vendor/samsung/gta7lite/gta7lite-vendor.mk)

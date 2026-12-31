@@ -1,0 +1,10 @@
+type sehradiomanager, domain;
+type sehradiomanager_exec, exec_type, file_type, vendor_file_type;
+
+init_daemon_domain(sehradiomanager)
+
+hal_client_domain(sehradiomanager, hal_telephony)
+
+allow sehradiomanager vendor_configs_file:file r_file_perms;
+
+get_prop(sehradiomanager, vendor_radio_prop)
