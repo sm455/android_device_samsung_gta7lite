@@ -11,7 +11,6 @@
 /vendor/bin/hw/android\.hardware\.light-service\.mt6765-common      u:object_r:samsung_hal_light_service_exec:s0
 /vendor/bin/hw/android\.hardware\.usb-service\.samsung              u:object_r:samsung_hal_usb_service_exec:s0
 /vendor/bin/hw/vendor\.samsung\.hardware\.gnss@2\.0-service         u:object_r:samsung_hal_gnss_service_exec:s0
-/vendor/bin/hw/mnld                                                 u:object_r:mnld_exec:s0
 /vendor/bin/tzts_daemon                                             u:object_r:tzts_daemon_exec:s0
 
 # EFS

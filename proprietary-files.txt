@@ -1,5 +1,11 @@
 # Unpinned blobs from gta7litewifixx-user 14 UP1A.231005.007 T220XXSAEYE4 release-keys
 
+# Apm
+vendor/lib64/libapmonitor_vendor.so
+vendor/lib64/vendor.mediatek.hardware.apmonitor@2.0.so
+vendor/lib64/libapmonitor_vendor.so
+vendor/lib64/vendor.mediatek.hardware.apmonitor@2.0.so
+
 # Audio
 vendor/etc/aurisys_config.xml
 vendor/lib/hw/audio.primary.mt6765.so

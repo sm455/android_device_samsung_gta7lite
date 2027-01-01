@@ -16,14 +16,8 @@ persist.vendor.radio.mtk_ps3_rat=G
 persist.vendor.radio.smart.data.switch=1
 persist.vendor.vilte_support=0
 persist.vendor.viwifi_support=0
-<<<<<<< HEAD
-ro.carrier=unknown
-ro.radio.noril=no
-ro.telephony.default_network=9
-=======
 persist.vendor.volte_support=0
 ro.telephony.default_cdma_sub=0
->>>>>>> 0cd4d99 (mt6765-common: Sync vendor_ril.prop with stock T225)
 ro.vendor.ap_info_monitor=0
 ro.vendor.epdg.support=false
 ro.vendor.md_auto_setup_ims=1
@@ -47,10 +41,4 @@ ro.vendor.num_md_protocol=2
 ro.vendor.pref_scale_enable_cfg=1
 ro.vendor.sec.radio.def_network=9
 ro.vendor.sim_me_lock_mode=0
-<<<<<<< HEAD
-vendor.rild.libargs=-d /dev/ttyC0
-vendor.rild.libpath=/vendor/lib64/libsec-ril.so
-vendor.sec.rild.libpath=/vendor/lib64/libsec-ril.so
-=======
 ro.vendor.sim_refresh_reset_by_modem=1
->>>>>>> 0cd4d99 (mt6765-common: Sync vendor_ril.prop with stock T225)
