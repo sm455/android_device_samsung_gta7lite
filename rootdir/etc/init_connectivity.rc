@@ -39,9 +39,3 @@ on property:vendor.connsys.driver.ready=yes && property:debug.vendor.connsys.sus
 
 on property:persist.vendor.em.dy.debug=1
     setprop persist.vendor.connsys.coredump.mode 0
-
-service stp_dump /vendor/bin/stp_dump3
-    user system
-    group system sdcard_rw misc
-    class core
-    disabled
