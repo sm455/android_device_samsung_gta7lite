@@ -11,6 +11,9 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/non_ab_device.mk)
 # Dalvik Heap Configuration
 $(call inherit-product, frameworks/native/build/tablet-10in-xhdpi-2048-dalvik-heap.mk)
 
+PRODUCT_EXTRA_VNDK_VERSIONS += 31
+PRODUCT_VENDOR_PROPERTIES += ro.vndk.version=31
+
 # Boot animation
 TARGET_SCREEN_HEIGHT := 1340
 TARGET_SCREEN_WIDTH := 800
